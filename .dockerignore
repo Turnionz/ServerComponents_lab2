@@ -1,0 +1,11 @@
+# .dockerignore
+.git
+.github
+.gitignore
+.venv
+__pycache__
+*.pyc
+.ruff_cache
+bruno_collection
+README.md
+docker-compose.yaml
